@@ -1,4 +1,4 @@
-# Paradise Nursery
+# e-plantShopping
 
 An e-commerce React app for shopping indoor plants.
 
